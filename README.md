@@ -1,4 +1,4 @@
-# ![AggioCad](images/dynalisp-banner.svg "AggioCad, formerly DynALisp")
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="images/aggiocad-banner-dark.svg"><img src="images/aggiocad-banner.svg" width="720" alt="AggioCad, formerly DynALisp"></picture></h1>
 
 [![Latest release](https://img.shields.io/github/v/release/Aggio-Labs/AggioCad?label=Download)](https://github.com/Aggio-Labs/AggioCad/releases/latest)
 [![User Guide](https://img.shields.io/badge/Docs-User%20Guide-78dad9)](https://aggio-labs.github.io/AggioCad.docs/)
