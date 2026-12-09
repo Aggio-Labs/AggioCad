@@ -1,4 +1,4 @@
-<h1><picture><source media="(prefers-color-scheme: dark)" srcset="images/aggiocad-banner-dark.fr.svg"><img src="images/aggiocad-banner.fr.svg" width="720" alt="AggioCad, anciennement DynALisp"></picture></h1>
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="images/aggiocad-banner-dark.fr.svg"><img src="images/aggiocad-banner.fr.svg" width="720" alt="AggioCad"></picture></h1>
 
 [![Dernière version](https://img.shields.io/github/v/release/Aggio-Labs/AggioCad?label=T%C3%A9l%C3%A9charger)](https://github.com/Aggio-Labs/AggioCad/releases/latest)
 [![Guide d'utilisation](https://img.shields.io/badge/Docs-Guide%20d'utilisation-78dad9)](https://aggio-labs.github.io/AggioCad.docs/index.fr.html)
@@ -7,9 +7,7 @@
 
 [English](README.md) | **Français**
 
-AggioCad (anciennement DynALisp) est un plug-in gratuit pour AutoCAD, d'Aggio Labs. Ses outils viennent en modules : **DynALisp**, une cinquantaine d'outils pour dessiner, organiser les calques, nettoyer et préparer les dessins pour la sortie, et plus de 100 outils de Lee Mac. Tout est dans un onglet **AggioCad** du ruban, chaque outil a sa page dans le Guide d'utilisation, et chaque réglage est dans une seule fenêtre, désactivé tant que vous ne l'activez pas.
-
-DynALisp s'appelle maintenant AggioCad : ses outils gardent leurs noms et leurs commandes (`Dyl-*`).
+AggioCad est un plug-in gratuit pour AutoCAD, d'Aggio Labs. Ses outils viennent en modules : **DynALisp**, une cinquantaine d'outils pour dessiner, organiser les calques, nettoyer et préparer les dessins pour la sortie, et plus de 100 outils de Lee Mac. Tout est dans un onglet **AggioCad** du ruban, chaque outil a sa page dans le Guide d'utilisation, et chaque réglage est dans une seule fenêtre, désactivé tant que vous ne l'activez pas.
 
 > [!WARNING]
 > **AggioCad est en plein développement.** Son installation n'est pas recommandée pour l'instant : les outils et les réglages changent encore d'une version à l'autre, et certains peuvent ne pas fonctionner comme décrit. Si vous l'installez quand même, c'est à vos risques et périls.
@@ -37,12 +35,12 @@ Envie de poser une question à Claude sur votre dessin ? Installez l'[Aggio Labs
 ## Configuration requise
 
 - **AutoCAD 2025 ou plus récent**, sous Windows (64 bits). AutoCAD LT ne peut pas exécuter AggioCad : il n'a pas AutoLISP.
-- **AutoCAD 2015 à 2024** : installez [DynALisp 1.2](https://github.com/Aggio-Labs/AggioCad/releases/tag/v1.2), la dernière version pour ces versions (elle reçoit encore des correctifs).
+- **AutoCAD 2015 à 2024** : installez [la version 1.2](https://github.com/Aggio-Labs/AggioCad/releases/tag/v1.2), la dernière version pour ces versions (elle reçoit encore des correctifs).
 
 ## Installation
 
 1. Fermez AutoCAD.
-2. Téléchargez `AggioCad-Setup-<version>.exe` (`DynALisp-Setup-<version>.exe` jusqu'à la version 2.1) depuis la [dernière version](https://github.com/Aggio-Labs/AggioCad/releases/latest) et lancez-le. Il s'installe pour votre utilisateur Windows seulement, sans droits d'administrateur.
+2. Téléchargez l'installateur (le fichier `.exe`) depuis la [dernière version](https://github.com/Aggio-Labs/AggioCad/releases/latest) et lancez-le. Il s'installe pour votre utilisateur Windows seulement, sans droits d'administrateur.
 3. Démarrez AutoCAD. S'il demande s'il faut charger AggioCad, choisissez **Toujours charger**.
 
 Windows peut avertir d'un éditeur inconnu (l'installateur n'est pas encore signé) : cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
