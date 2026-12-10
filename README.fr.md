@@ -55,27 +55,27 @@ Ouvrez l'onglet **AggioCad** du ruban : un groupe de fonctions par famille d'out
 
 | Commande | Ce qu'elle fait |
 | --- | --- |
-| `Dyl-Info` | Votre version, les nouvelles versions, les liens |
-| `Dyl-Docs` | Ouvre le Guide d'utilisation |
-| `Dyl-Settings` | Tous les réglages d'AggioCad, dans une seule fenêtre |
-| `Dyl-Suite` | Activer ou désactiver des outils, changer leurs noms courts (alias) |
-| `Dyl-UserFiles` | Vos préréglages et listes modifiés : les réinitialiser, ou exporter et importer vos réglages |
-| `Dyl-Diagnostics` | Un rapport à joindre quand quelque chose ne va pas |
+| `Agl-Info` | Votre version, les nouvelles versions, les liens |
+| `Agl-Docs` | Ouvre le Guide d'utilisation |
+| `Agl-Settings` | Tous les réglages d'AggioCad, dans une seule fenêtre |
+| `Agl-Suite` | Activer ou désactiver des outils, changer leurs noms courts (alias) |
+| `Agl-UserFiles` | Vos préréglages et listes modifiés : les réinitialiser, ou exporter et importer vos réglages |
+| `Agl-Diagnostics` | Un rapport à joindre quand quelque chose ne va pas |
 
 Chaque fenêtre a un bouton **Open Docs** qui ouvre sa page du Guide d'utilisation.
 
 ## Mises à jour
 
-`Dyl-Info` vous avertit quand une nouvelle version sort : **Update to...** montre ce qui a changé et l'installe à la fermeture d'AutoCAD. Pour installer les mises à jour sans qu'on vous le demande, activez **Install updates automatically** dans `Dyl-Settings` (vérifié une fois par jour). Vos modifications et réglages sont gardés à chaque mise à jour. Chaque [version](https://github.com/Aggio-Labs/AggioCad/releases) liste ce qui a changé.
+`Agl-Info` vous avertit quand une nouvelle version sort : **Update to...** montre ce qui a changé et l'installe à la fermeture d'AutoCAD. Pour installer les mises à jour sans qu'on vous le demande, activez **Install updates automatically** dans `Agl-Settings` (vérifié une fois par jour). Vos modifications et réglages sont gardés à chaque mise à jour. Chaque [version](https://github.com/Aggio-Labs/AggioCad/releases) liste ce qui a changé.
 
 ## Désinstallation
 
-Désinstallez AggioCad depuis **Paramètres > Applications** de Windows. Il propose d'abord d'enregistrer vos réglages dans un dossier de votre choix, puis retire tout ce qu'AggioCad a ajouté. Pour déplacer vos réglages sans désinstaller, utilisez **Export settings** et **Import settings** dans `Dyl-UserFiles`.
+Désinstallez AggioCad depuis **Paramètres > Applications** de Windows. Il propose d'abord d'enregistrer vos réglages dans un dossier de votre choix, puis retire tout ce qu'AggioCad a ajouté. Pour déplacer vos réglages sans désinstaller, utilisez **Export settings** et **Import settings** dans `Agl-UserFiles`.
 
 ## Aide et idées
 
 - Lisez le [Guide d'utilisation](https://aggio-labs.github.io/AggioCad.docs/index.fr.html), ou posez votre question sur [Discord](https://discord.gg/hP2UEVpK).
-- Un problème, une idée ? Ouvrez une [issue](https://github.com/Aggio-Labs/AggioCad/issues) : dites ce que vous avez fait et ce qui s'est passé, et joignez le rapport de `Dyl-Diagnostics` (il ne contient aucune information personnelle, et vous pouvez le lire avant de l'envoyer).
+- Un problème, une idée ? Ouvrez une [issue](https://github.com/Aggio-Labs/AggioCad/issues) : dites ce que vous avez fait et ce qui s'est passé, et joignez le rapport de `Agl-Diagnostics` (il ne contient aucune information personnelle, et vous pouvez le lire avant de l'envoyer).
 
 &nbsp;
 
