@@ -53,27 +53,27 @@ Open the **AggioCad** tab of the ribbon: one panel per group of tools, and the a
 
 | Command | What it does |
 | --- | --- |
-| `Dyl-Info` | Your version, new versions, links |
-| `Dyl-Docs` | Opens the User Guide |
-| `Dyl-Settings` | Every setting of AggioCad, in one window |
-| `Dyl-Suite` | Turn tools on or off, change their short names (aliases) |
-| `Dyl-UserFiles` | Your edited presets and lists: reset them, or export and import your settings |
-| `Dyl-Diagnostics` | A report to attach when something goes wrong |
+| `Agl-Info` | Your version, new versions, links |
+| `Agl-Docs` | Opens the User Guide |
+| `Agl-Settings` | Every setting of AggioCad, in one window |
+| `Agl-Suite` | Turn tools on or off, change their short names (aliases) |
+| `Agl-UserFiles` | Your edited presets and lists: reset them, or export and import your settings |
+| `Agl-Diagnostics` | A report to attach when something goes wrong |
 
 Every window has an **Open Docs** button that opens its page of the User Guide.
 
 ## Updates
 
-`Dyl-Info` tells you when a new version is out: **Update to...** shows what changed and installs it when you close AutoCAD. To install updates without being asked, turn on **Install updates automatically** in `Dyl-Settings` (checked once a day). Your edits and settings are kept by every update. Each [release](https://github.com/Aggio-Labs/AggioCad/releases) lists what changed.
+`Agl-Info` tells you when a new version is out: **Update to...** shows what changed and installs it when you close AutoCAD. To install updates without being asked, turn on **Install updates automatically** in `Agl-Settings` (checked once a day). Your edits and settings are kept by every update. Each [release](https://github.com/Aggio-Labs/AggioCad/releases) lists what changed.
 
 ## Uninstall
 
-Uninstall AggioCad from Windows **Settings > Apps**. It first offers to save your settings in a folder you choose, then removes everything AggioCad added. To move your settings without uninstalling, use **Export settings** and **Import settings** in `Dyl-UserFiles`.
+Uninstall AggioCad from Windows **Settings > Apps**. It first offers to save your settings in a folder you choose, then removes everything AggioCad added. To move your settings without uninstalling, use **Export settings** and **Import settings** in `Agl-UserFiles`.
 
 ## Help And Ideas
 
 - Read the [User Guide](https://aggio-labs.github.io/AggioCad.docs/), or ask on [Discord](https://discord.gg/hP2UEVpK).
-- Found a problem, or have an idea? Open an [issue](https://github.com/Aggio-Labs/AggioCad/issues): say what you did and what happened, and attach the report of `Dyl-Diagnostics` (it holds no personal information, and you can read it before sending).
+- Found a problem, or have an idea? Open an [issue](https://github.com/Aggio-Labs/AggioCad/issues): say what you did and what happened, and attach the report of `Agl-Diagnostics` (it holds no personal information, and you can read it before sending).
 
 &nbsp;
 
