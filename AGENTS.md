@@ -1,7 +1,8 @@
 # AggioCad
 
 Instructions for any AI model or coding agent working in this repository (Claude
-Code, Codex, Cursor, Copilot, Gemini...). `CLAUDE.md` only imports this file.
+Code, Codex, Cursor, Copilot, Gemini...). There is no `CLAUDE.md`: Claude Code
+reads this file too.
 
 This repository is the public home of AggioCad for its **users**: the README
 (`README.md` in English, `README.fr.md` in French), the licence, the pictures of
@@ -11,8 +12,8 @@ the README (`images`) and the releases (the setup and What's New), published by
 code.
 
 - The code, the docs and the conventions are in **AggioCad.bundle**: read its
-  `AGENTS.md` and `CONVENTIONS.md` before any change, here too. A change to
-  AggioCad itself is made there.
+  `AGENTS.md` and its conventions (`Conventions/README.md`) before any change,
+  here too. A change to AggioCad itself is made there.
 - The README speaks to users only: what AggioCad does, how to install it and get
   started, in plain words. Programmers are sent to AggioCad.bundle, whose README
   is theirs.
