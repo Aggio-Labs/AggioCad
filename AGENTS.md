@@ -17,10 +17,11 @@ code.
   started, in plain words. Programmers are sent to AggioCad.bundle, whose README
   is theirs.
 - `README.md` and `README.fr.md` are changed together, and say the same thing.
-- Every Markdown file follows markdownlint, in its latest version, with the
-  settings of `.markdownlint.jsonc` (the same as in AggioCad.bundle): see
-  *Markdown* in its conventions. Check with
-  `npx markdownlint-cli2@latest "**/*.md"`.
+- Every Markdown file follows the Markdown convention of Aggio Labs
+  (`conventions/Markdown.md` of `Aggio-Labs/.github`): the latest markdownlint
+  with the settings of `.markdownlint.jsonc`, an exact copy of the one of
+  `Aggio-Labs/.github`. Check with `npx markdownlint-cli2@latest "**/*.md"`; the
+  *Markdown* workflow calls the shared one on each push.
 - The product is named AggioCad; DynALisp is only the name of one of its
   modules.
 - The pictures of `images` are copies of those of AggioCad.bundle (the banner
