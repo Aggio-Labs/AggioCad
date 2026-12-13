@@ -18,3 +18,5 @@ permissions:
 jobs:
   markdownlint:
     uses: Aggio-Labs/.github/.github/workflows/markdownlint.yml@feature/shared-markdownlint
+    with:
+      settings-ref: feature/shared-markdownlint
