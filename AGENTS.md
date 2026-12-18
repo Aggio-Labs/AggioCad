@@ -18,17 +18,18 @@ code.
   started, in plain words. Programmers are sent to AggioCad.bundle, whose README
   is theirs.
 - `README.md` and `README.fr.md` are changed together, and say the same thing.
-- Every Markdown file follows the Markdown convention of Aggio Labs
-  (`conventions/Markdown.md` of `Aggio-Labs/.github`): the latest markdownlint
-  with the settings of `.markdownlint.jsonc`, an exact copy of the one of
-  `Aggio-Labs/.github`. Check with `npx markdownlint-cli2@latest "**/*.md"`; the
-  *Markdown* workflow calls the shared one on each push.
+- Every file follows the conventions of Aggio Labs
+  (<https://github.com/Aggio-Labs/.github/tree/main/conventions>): Git, Files
+  and Markdown. Their settings are exact copies of those of `Aggio-Labs/.github`:
+  `.editorconfig`, `.gitattributes` (this repository adds nothing below their
+  line `# --- This repository ---`) and `.markdownlint.jsonc`. Check with
+  `npx markdownlint-cli2@latest "**/*.md"`; the *Markdown* workflow calls the
+  shared one on each push.
 - The product is named AggioCad; DynALisp is only the name of one of its
   modules.
 - The pictures of `images` are copies of those of AggioCad.bundle (the banner
   from `Contents/Resources/Icons`), never edited here: copy them again when they
   change there.
-- Branches and commits follow the *Git* section of the conventions of
-  AggioCad.bundle: a branch made from `main` (`docs/<name>`...), files staged by
-  path, never a force push. Merging into `main` and publishing a release are the
-  owner's call.
+- Branches and commits follow the Git convention of Aggio Labs: a branch made
+  from `main` (`docs/<name>`...), files staged by path, never a force push.
+  Merging into `main` and publishing a release are the owner's call.
